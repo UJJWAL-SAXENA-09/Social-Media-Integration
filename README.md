@@ -1,7 +1,7 @@
 # Social-Media-Integration
 
 ## Tech Used
-Android Studio, Jave, Kotlin
+Android Studio, Java, Kotlin
 
 ## UI
 
