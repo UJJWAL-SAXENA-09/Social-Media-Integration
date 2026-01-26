@@ -1,4 +1,4 @@
-# Social-Media-Integration
+# Social Media Integration
 
 ## Tech Used
 Android Studio, Java, Kotlin
