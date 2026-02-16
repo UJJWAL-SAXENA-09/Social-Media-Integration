@@ -12,7 +12,7 @@ https://user-images.githubusercontent.com/86782553/227746717-f55b1ca4-4226-4ff7-
 
 ## About
 
-This app is Contains a landing page for a basic app
+This app contains a landing page.
 
 It includes login page
 User may login either gmail or using their facebook
