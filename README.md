@@ -14,5 +14,5 @@ https://user-images.githubusercontent.com/86782553/227746717-f55b1ca4-4226-4ff7-
 
 This app contains a landing page.
 
-It includes login page
+It includes a login page.
 User may login either gmail or using their facebook
