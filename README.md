@@ -2,7 +2,7 @@
 
 ## Technologies
 
-Android Studio, Java, Kotlin
+Android Studio, Java, and Kotlin.
 
 ## UI
 
