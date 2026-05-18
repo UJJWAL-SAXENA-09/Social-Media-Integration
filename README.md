@@ -4,7 +4,7 @@
 
 Android Studio, Java, and Kotlin.
 
-## UI
+## Interface preview
 
 
 https://user-images.githubusercontent.com/86782553/227746717-f55b1ca4-4226-4ff7-aa24-d5c8bb8ab426.mp4
