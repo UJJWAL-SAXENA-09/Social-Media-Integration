@@ -16,3 +16,7 @@ This app contains a landing page.
 
 It includes a login page.
 The intended sign-in options are Gmail and Facebook.
+
+## Repository layout
+
+[build.gradle](build.gradle) contains top-level build configuration, and [settings.gradle](settings.gradle) declares the app module.
