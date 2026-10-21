@@ -20,3 +20,5 @@ The intended sign-in options are Gmail and Facebook.
 ## Repository layout
 
 [build.gradle](build.gradle) contains top-level build configuration, and [settings.gradle](settings.gradle) declares the app module.
+
+The `app/` module and `gradle/wrapper/` files are absent from this checkout. Restore those files before attempting a Gradle build.
